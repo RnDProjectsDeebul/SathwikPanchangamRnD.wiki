@@ -2,13 +2,13 @@
 
 * Reviewed draft proposal
 
-* 22/04/2022.
+## 22/04/2022.
 * Got feedback for the draft proposal.
 * adding uncertainty as a new input to the data D= (x,y,u)
 * Need to create a block diagram for the proposed method.
 * Need to add figures and some numbers to the project proposal.
 
-27/04/2022.
+## 27/04/2022.
 * There are 80 classes in YCB dataset how many classes are we going to consider.
 * Dataset is represented as D =(x,y,u) are we considering the same format for training and testing or we will use this format only during testing.
 *Is there any good application/platform other than tmux for working/ on the server.
