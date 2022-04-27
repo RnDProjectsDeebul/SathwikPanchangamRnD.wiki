@@ -14,3 +14,7 @@
 * There are 18 classes in @work components data set and some of them have variations should we consider all of the classes? -----> Use all
 * Dataset is represented as D =(x,y,u) are we considering the same format for training and testing or we will use this format only during testing?-----> For now only for testing.
 * Is there any good application/platform other than tmux for working/ on the server.--------->
+
+### Notes
+1. Find papers that use blender for generating datasets.
+2. Find papers which use synthetic data sets for uncertainty quantification.
