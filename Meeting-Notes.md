@@ -10,7 +10,7 @@
 
 ## 27/04/2022.
 ### Questions
-* There are 80 classes in YCB dataset how many classes are we going to consider?
-* There are 18 classes in @work components data set and some of them have variations should we consider all of the classes?
-* Dataset is represented as D =(x,y,u) are we considering the same format for training and testing or we will use this format only during testing?
-* Is there any good application/platform other than tmux for working/ on the server.
+* There are 80 classes in YCB dataset how many classes are we going to consider?----------> Start with 10 
+* There are 18 classes in @work components data set and some of them have variations should we consider all of the classes? -----> Use all
+* Dataset is represented as D =(x,y,u) are we considering the same format for training and testing or we will use this format only during testing?-----> For now only for testing.
+* Is there any good application/platform other than tmux for working/ on the server.--------->
