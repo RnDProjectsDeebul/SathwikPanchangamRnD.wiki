@@ -18,3 +18,11 @@
 ### Notes
 1. Find papers that use blender for generating datasets.
 2. Find papers which use synthetic data sets for uncertainty quantification.
+
+## 04/05/2022.
+### Questions:
+1. How should the dataset look like? or which kind of dataset we are using images in different folders with class labels or all images in one folder and labels as another file.
+2. Do we generate data-sets for individual objects or do we generate as a combined objects in one image?
+3. Are we going to perform any experiments for defining the rule/human-based criteria?
+4. On basis of which parameters are we considering the optimal lighting and occlusion conditions? /How are we defining the threshold?
+### Notes:
