@@ -4,19 +4,15 @@
 
 1. Never ever have a content for less than 1hr talk 
 2. never have full text slides .
-	- If you have text . it shld cm point by point 
+    - If you have text . it shld cm point by point 
 3. Define ground truth ? 
     - ground truth for uncertainty is not a easy concept to understand
     - Maybe this should be the first slide with image 
-
 4. Speak up and do some voice exercise 
     - Read about speaking with confidence
-
 6. Why blenderproc is not enough ? 
-
 7. Focus: Fuzzy rules 
     - Lets remove DSL all together
-
 8. Running example on paper 
     - Conceptually go though . 
     - starting from fuzzy rule 
