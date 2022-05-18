@@ -4,3 +4,9 @@
 2. Meeting with Prof.
 3. Something with  blender
 4. Understanding 5 uncertainty papers
+
+# Second Goal Set -> 15/06/2022
+1. Update Readme.md file
+2. Automate the complete pipeline for a Deep learning network including train, eval, and figures everything should be.py files and main file
+   convert from jupyter notebooks to python files. Don't use jupyter notebooks.
+3. 
