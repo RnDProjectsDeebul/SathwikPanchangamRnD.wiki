@@ -1,9 +1,9 @@
 
 # First Goal Set -> 11/05/2022
-1. Write the Draft Proposal
-2. Meeting with Prof.
-3. Something with  blender
-4. Understanding 5 uncertainty papers
+1. :heavy_check_mark: Write the Draft Proposal
+2. :heavy_check_mark:  Meeting with Prof.
+3. :heavy_check_mark: Something with  blender
+4. :x:  Understanding 5 uncertainty papers
 
 # Second Goal Set -> 15/06/2022
 1. Update Readme.md file
