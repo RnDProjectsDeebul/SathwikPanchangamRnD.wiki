@@ -13,7 +13,10 @@
    Generating dataset.
    Learning bpy.
    Creating a list of parameters.
-5. Create one simple fuzzy rule in python.
-6. Understanding 3 uncertainty papers.
+5. :x: Create one simple fuzzy rule in python.
+6. :x: Understanding 3 uncertainty papers.
 # Third Goal Set -> 15/07/22
-1. 
+1. Add scheduler in the DNN pipeline.
+2. Add augmentation techniques to the DNN pipeline.
+3. Train the DNN model for evidential loss on the cluster for the ausus_combined dataset.
+4. Write a summary for the 3 papers and add questions.
