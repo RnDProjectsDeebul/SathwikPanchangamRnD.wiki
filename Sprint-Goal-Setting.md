@@ -30,3 +30,7 @@
 6. Train DNN model using evidential loss and asus_combined dataset in cluster.
 7. Train DNN model using cross_entropy loss and 2 classes of synthetic dataset.
 8. Answer research question for mid-term ----> 
+   * Which method can be used for determining the ground truth for uncertainty.
+       * How do we generate ground truth values from the rule based criteria.
+       * How do we map the uncertainites to the synthetic dataset.
+
