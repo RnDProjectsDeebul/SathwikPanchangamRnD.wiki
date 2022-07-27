@@ -33,4 +33,5 @@
    * Which method can be used for determining the ground truth for uncertainty.
        * How do we generate ground truth values from the rule based criteria.
        * How do we map the uncertainites to the synthetic dataset.
+       * What are the modifiable parameters in blender.
 
