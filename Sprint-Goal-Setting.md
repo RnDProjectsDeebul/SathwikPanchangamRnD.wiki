@@ -29,3 +29,4 @@
 5. Train DNN model using evidential loss and the 2 synthetic dataset classes along with uncertainty labels.
 6. Train DNN model using evidential loss and asus_combined dataset in cluster.
 7. Train DNN model using cross_entropy loss and 2 classes of synthetic dataset.
+8. Answer research question for mid-term ----> 
