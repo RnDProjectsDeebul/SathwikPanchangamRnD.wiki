@@ -16,7 +16,11 @@
 5. :x: Create one simple fuzzy rule in python.
 6. :x: Understanding 3 uncertainty papers.
 # Third Goal Set -> 15/07/22
-1. Add scheduler in the DNN pipeline.
-2. Add augmentation techniques to the DNN pipeline.
-3. Train the DNN model for evidential loss on the cluster for the ausus_combined dataset.
-4. Write a summary for the 3 papers and add questions.
+1. :heavy_check_mark: Add scheduler in the DNN pipeline.
+2. :heavy_check_mark: Add augmentation techniques to the DNN pipeline.
+3. :x: Train the DNN model for evidential loss on the cluster for the ausus_combined dataset.
+4. :heavy_check_mark: Write a summary for the 3 papers and add questions.
+
+# Fourth Goal set -> 15/08/2022.
+1. Generate synthetic dataset for two classes (50 or 100 images for each class) use same background with random rotation and random lighting.
+2. 
