@@ -23,4 +23,5 @@
 
 # Fourth Goal set -> 15/08/2022.
 1. Generate synthetic dataset for two classes (50 or 100 images for each class) use same background with random rotation and random lighting.
-2. 
+2. Create one simple umcertainty rule (lighting)
+3. Create code for generating uncertainty label for one simple uncertainty rule (lighting)
