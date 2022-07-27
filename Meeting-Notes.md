@@ -1,3 +1,9 @@
+## July 20
+### Feedback
+1. For the uncertainty generator we define human criteria as fuzzy rules.
+2. 
+
+
 ## May 12 
 
 ### Feedback
