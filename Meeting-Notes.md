@@ -1,7 +1,9 @@
 ## July 20
 ### Feedback
 1. For the uncertainty generator we define human criteria as fuzzy rules.
-2. 
+2. Use piecewise function for generating the uncertainty values.
+3. For one light value generate uncertainty value and for remaining classes split the remaining value equally (use uniform distribution)
+4. Create a document and write the questions and future works and your assumptions.
 
 
 ## May 12 
