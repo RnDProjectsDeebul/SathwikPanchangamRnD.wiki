@@ -4,7 +4,7 @@
 2. **RQ2** 
     * What are the modifiable parameters in blender
     * Which parameters of all the available options can be used/helpful for generating the datasets (classification and uncertainty labels)
-3. Complete Texture baking for @work components and save the files in .obj format and necessary images for applying textures later.
+3. Complete Texture baking process for @work components and save the files in .obj format and necessary images for applying textures later.
 4. Modify the dataset generation code with requirements and refactor the code.
 
 # Fourth Goal set -> 15/08/2022.
