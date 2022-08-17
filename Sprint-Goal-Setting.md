@@ -4,8 +4,9 @@
 2. **RQ2** 
     * What are the modifiable parameters in blender
     * Which parameters of all the available options can be used/helpful for generating the datasets (classification and uncertainty labels)
-3. Complete Texture baking process for @work components and save the files in .obj format and necessary images for applying textures later.
-4. Modify the dataset generation code with requirements and refactor the code.
+3. Find code for ensembles uncertainty estimation technique and integrate it in your code.
+4. Complete Texture baking process for @work components and save the files in .obj format and necessary images for applying textures later.
+5. Modify the dataset generation code with requirements and refactor the code.
 
 # Fourth Goal set -> 15/08/2022.
 1. :heavy_check_mark:  Generate synthetic dataset for two classes (50 or 100 images for each class) use same background with random rotation and random lighting. ----> select objects like M20 and M30.
