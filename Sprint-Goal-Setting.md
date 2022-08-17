@@ -35,3 +35,6 @@
        * How do we map the uncertainites to the synthetic dataset.
        * What are the modifiable parameters in blender.
 
+# Fifth Goal Set -> 15/09/2022.
+
+
