@@ -10,10 +10,10 @@
 
 # Fourth Goal set -> 15/08/2022.
 1. :heavy_check_mark:  Generate synthetic dataset for two classes (50 or 100 images for each class) use same background with random rotation and random lighting. ----> select objects like M20 and M30.
-2. Create one simple uncertainty rule (lighting)
-3. Create code for generating uncertainty label for one simple uncertainty rule (lighting)
-4. Generate dataset for 2 classes along with uncertainty labels (50 or 100 images)
-5. Train DNN model using evidential loss and the 2 synthetic dataset classes along with uncertainty labels.
+2. :heavy_check_mark: Create one simple uncertainty rule (lighting)
+3. :heavy_check_mark: Create code for generating uncertainty label for one simple uncertainty rule (lighting)
+4. :heavy_check_mark: Generate dataset for 2 classes along with uncertainty labels (50 or 100 images)
+5. :heavy_check_mark: Train DNN model using evidential loss and the 2 synthetic dataset classes along with uncertainty labels.
 6. :heavy_check_mark: Train DNN model using evidential loss and asus_combined dataset in cluster.
 7. :heavy_check_mark:  Train DNN model using cross_entropy loss and 2 classes of synthetic dataset.
 8. Answer research question for mid-term ----> 
